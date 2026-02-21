@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+         <div class="apply_box">
+            <h1> Job Application <span class="title_small">(Web)</span></h1>
+            <form action="">
+                <div class="form_container">
+                    <div class="form_control">
+                        <label for="first_name">First Name</label>
+                        <input type="text" name="first_name" id="first_name" placeholder="Enter Your First Name.." required>
+                    </div>
+                    <div class="form_control">
+                        <label for="last_name">Last Name</label>
+                        <input type="text" name="last_name" id="last_name" placeholder="Enter Your Last Name.." required>
+                    </div>
+                    <div class="form_control">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" placeholder="Enter Your Email.." required> 
+                    </div>
+                    <div class="form_control">
+                        <label for="Job_role">Job Role</label>
+                       <select name="job_role" id="job_role" required>
+                        <option value=""  selected disabled>Select Job Role</option>
+                        <option value="React">React Developer</option>
+                        <option value="Node.js">Node.js Developer</option>
+                        <option value="Full_Stack">Full Stack Developer</option>
+                        <option value="Frontend">Frontend Developer</option>
+                       </select>
+                    </div>
+                    <div class="textarea_control">
+                        <label for="address">Address</label>
+                        <textarea name="address" id="address" rows="4" cols="50" placeholder="Enter Address" required></textarea>
+                    </div>
+                    <div class="form_control">
+                        <label for="city">City</label>
+                        <input type="text" placeholder="Enter Your City Name.." id="city" name="city" required>
+                    </div>
+                    <div class="form_control">
+                        <label for="pincode">Pin Code</label>
+                        <input type="number" placeholder="Enter Your Pin Code.." id="pincode" name="pincode" required>
+                    </div>
+                    <div class="form_control">
+                        <label for="date">D.O.B</label>
+                        <input type="date" value="2026-02-21" id="date" name="date" required>
+                    </div>
+                    <div class="form_control">
+                        <label for="upload">Upload Your CV</label>
+                        <input type="file" name="upload" id="upload" required>
+                    </div>
+                    <div class="button_container">
+                        <button type="submit">Apply Now</button>
+                    </div>
+                </div>
+            </form>
+         </div>
+    </div>
+</body>
+</html>
